@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Shalya A - Personal Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Personal Website</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home">
+      <img src="images/profile.jpg" alt="Shalya A Profile Photo" class="profile-pic">
+      <h2>Hello, I'm <span>Shalya A</span></h2>
+      <p class="tagline">Computer Science &amp; Engineering Student | Web Developer</p>
+      <p>
+        I'm passionate about designing responsive web interfaces, building practical software solutions,
+        and continuously learning modern web and cloud technologies.
+      </p>
+
+      <div class="home-actions">
+        <button id="showMore" type="button">Show More</button>
+        <a href="resume.html" class="btn btn-outline">View Resume</a>
+        <a href="biodata.html" class="btn btn-outline">View Bio-data</a>
+      </div>
+
+      <div id="extraInfo" style="display: none;">
+        <p>
+          I enjoy solving algorithmic problems, collaborating on full-stack academic projects,
+          and turning creative ideas into clean, user-friendly applications.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Shalya A | Personal Portfolio Website</p>
+  </footer>
+</body>
+</html>
